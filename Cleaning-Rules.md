@@ -13,5 +13,5 @@ The Major Cleaning rules in Order:
 
 1. If "abag_HHPOP_dist > abag_TOTPOP_dist", set HHPOP to TOTPOP
 
-1. If "abag_EMPRES_dist > abag_HHPOP_dist", set EMPRES to HHPOP
-
+1. If "abag_EMPRES_dist > abag_HHPOP_dist | abag_TOTHH_dist >= 50 & abag_EMPRES_dist == 0", 
+set EMPRES to HHPOP * (SD or City avg_EMPRES/HHPOP)
