@@ -7,11 +7,11 @@ The Major Cleaning rules in Order:
 1. If "RP_TOTPOP>=10 & AGE0513==0" or "RP_TOTPOP>=10 & AGE1417==0" or "RP_TOTPOP>=10 & AGE1824==0", replace AGE factor with the DIST average.
 
 1. If 'RP_TEMP >=5 & RETEMP + SEREMP + OTHEMP + AGEMP + MANEMP + WHOEMP == 0', Replace TEMP factors with the SDIST Average.
+1. If "abag_TOTHH_dist > 0 & abag_HHPOP_dist == 0 & TAZ <= 1490", Make HHPOP = TOTPOP = abag_TOTHH_dist * (City Average HHPOP/TOTHH )
+
+1. If "abag_TOTHH_dist > 0 & abag_HHPOP_dist == 0 & TAZ > 1490", Make HHPOP = TOTPOP = abag_TOTHH_dist * (Superdistrict HHPOP/TOTHH ) 
 
 1. If "abag_HHPOP_dist > abag_TOTPOP_dist", set HHPOP to TOTPOP
 
 1. If "abag_EMPRES_dist > abag_HHPOP_dist", set EMPRES to HHPOP
 
-1. If "abag_TOTHH_dist > 0 & abag_HHPOP_dist == 0 & TAZ <= 1490", Make HHPOP = TOTPOP = abag_TOTHH_dist * (City Average HHPOP/TOTHH )
-
-1. If "abag_TOTHH_dist > 0 & abag_HHPOP_dist == 0 & TAZ > 1490", Make HHPOP = TOTPOP = abag_TOTHH_dist * (Superdistrict HHPOP/TOTHH ) 
